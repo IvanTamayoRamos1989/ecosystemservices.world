@@ -21,7 +21,6 @@
     { "source": "/llms-full.txt", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/llms-full.txt" },
     { "source": "/openapi.json", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/openapi.json" },
     { "source": "/health", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/health" },
-    { "source": "/metrics", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/metrics" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
