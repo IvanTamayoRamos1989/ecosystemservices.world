@@ -14,6 +14,7 @@ const footerLinks = {
   Company: [
     { label: 'About ESW', href: '#about' },
     { label: 'Contact', href: '#contact' },
+    { label: 'ESW-P000001 · Seguridad para agentes', href: '/p/000001' },
   ],
 }
 

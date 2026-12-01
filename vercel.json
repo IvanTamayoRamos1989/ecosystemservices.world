@@ -1,4 +1,5 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
@@ -8,6 +9,19 @@
   },
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api" },
+    { "source": "/p/000001", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/p/000001" },
+    { "source": "/dashboard", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/dashboard" },
+    { "source": "/leaderboard", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/leaderboard" },
+    { "source": "/mcp", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/mcp" },
+    { "source": "/rpc", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/rpc" },
+    { "source": "/v1/:path*", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/v1/:path*" },
+    { "source": "/.well-known/agent-card.json", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/.well-known/agent-card.json" },
+    { "source": "/.well-known/jwks.json", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/.well-known/jwks.json" },
+    { "source": "/llms.txt", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/llms.txt" },
+    { "source": "/llms-full.txt", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/llms-full.txt" },
+    { "source": "/openapi.json", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/openapi.json" },
+    { "source": "/health", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/health" },
+    { "source": "/metrics", "destination": "https://aegis-x402-3xlzyppmjq-uc.a.run.app/metrics" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

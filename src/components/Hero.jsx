@@ -67,6 +67,12 @@ function Hero() {
               Explore Services
             </a>
           </div>
+          <a
+            href="/p/000001"
+            className="inline-flex items-center mt-6 text-sm text-slate hover:text-navy transition-colors"
+          >
+            ESW-P000001 · Seguridad para agentes
+          </a>
         </div>
 
         {/* Metrics Strip */}
